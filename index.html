@@ -10,7 +10,7 @@
             <header>
                 <div class="container">
                     <nav
-                        style="touch-action: pinch-zoom; transform-box; transform-style: var(background-image); float: right;">
+                        style="touch-action: pinch-zoom transform-box; transform-style: var(background-image); float: right;">
                         <ul>
                             <li><a href="index.html">Home</a></li>
                             <li><a href="about.html">About</a></li>
@@ -53,8 +53,7 @@
                         style="text-decoration-color: darkblue; align-content: center; text-align: center; font-size: larger; font: bold;">About
                         Me:</h2>
 
-                    <p
-                        style="text-box; text-align: center; align-content: black;">
+                    <p  :style="text-box; text-align: center; align-content: black":>
                         I HELP PERSONAL BRANDS AND BUSINESSES COMMUNICATE BETTER
                         THROUGH CONTENT WRITING. BE IT SOCIAL MEDIA SPEECHES,
                         ARTICLES, OR YOUR PERSONAL BIOGRAPHY, I HAVE GOT YOU
@@ -234,10 +233,10 @@
                             <!--Comments and Replies-->
                             <label for="username">Name</label>
                             <input type="text" id="username"
-                                name="username"><br>
+                                name="username" placeholder="Enter your username" required><br>
                             <label for="email">Email Address</label>
                             <input type="email" id="email" name="email"
-                                required><br>
+                              placeholder="You@gmail.com"  required><br>
                             <label for="country">Select Your Country</label>
                             <select name="country" required>
                                 <option value="Ghana">Ghana</option>
