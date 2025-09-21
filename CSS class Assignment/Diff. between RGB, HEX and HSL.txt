@@ -1,0 +1,16 @@
+RGB, HEX, and HSL are different ways to represent and describe colors, but they each have a unique approach and are used for different purposes.
+RGB (Red, Green, Blue) 🔴🟢🔵
+RGB is an additive color model based on how screens and digital displays create color using light. It defines a color by the intensity of its red, green, and blue components. The values for each component typically range from 0 to 255. A value of 0 means no light of that color, while 255 means the maximum intensity.
+ * Syntax: rgb(red, green, blue)
+ * Example: rgb(255, 0, 0) is pure red, rgb(0, 0, 0) is black (no light), and rgb(255, 255, 255) is white (all colors at full intensity).
+HEX (Hexadecimal) 🔢
+A HEX code is a shorthand, hexadecimal representation of an RGB color. Instead of using three decimal numbers, it uses a six-digit hexadecimal number. The first two digits represent red, the next two represent green, and the final two represent blue. Each pair of digits can range from 00 to FF, which is the hexadecimal equivalent of 0 to 255 in decimal.
+ * Syntax: #RRGGBB
+ * Example: #FF0000 is pure red, which is the hexadecimal equivalent of rgb(255, 0, 0). #000000 is black, and #FFFFFF is white.
+HSL (Hue, Saturation, Lightness) 🎨
+HSL is a more intuitive color model that describes colors based on how humans perceive them. It's often easier for designers to use because you can change a color's lightness or saturation without altering its hue.
+ * Hue: The actual color, represented as an angle on a color wheel from 0 to 360 degrees. For example, 0 is red, 120 is green, and 240 is blue.
+ * Saturation: The purity or intensity of the color, expressed as a percentage from 0% (grayscale) to 100% (pure color).
+ * Lightness: The brightness of the color, also a percentage from 0% (black) to 100% (white). A lightness of 50% represents the purest version of the color.
+ * Syntax: hsl(hue, saturation, lightness)
+ * Example: hsl(0, 100%, 50%) is pure red. To make it a darker red, you would simply decrease the lightness value, for instance, hsl(0, 100%, 25%). This is much simpler than trying to figure out the new RGB or HEX values.
